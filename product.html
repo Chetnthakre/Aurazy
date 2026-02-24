@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+  <head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="styles.css"/>
+
+  </head>
+
+  <body>
+
+
+<section class="product-page">
+  
+
+  <div class="product-wrapper">
+
+    <!-- LEFT : IMAGE -->
+    <div class="product-images">
+      <img id="product-img" src="" alt="Product Image">
+    </div>
+
+    <!-- RIGHT : DETAILS -->
+    <div class="product-info">
+      <h1 id="product-name"></h1>
+
+      <div class="price-box">
+        <span class="old-price" id="old-price"></span>
+        <span class="new-price" id="new-price"></span>
+        <span class="sale-tag">Sale</span>
+      </div>
+
+      <p class="tax">Taxes included.</p>
+
+      <!-- SIZE -->
+      <div class="option-block">
+        <div class="option-header">
+          <span>Size</span>
+          <a href="#">Size Chart</a>
+        </div>
+
+        <div class="size-options">
+          <button data-size="XS">XS</button>
+          <button data-size="S">S</button>
+          <button data-size="L" class ="active">L</button>
+          <button data-size="M">M</button>
+          <button data-size="XL">XL</button>
+          <button data-size="2XL">2XL</button> 
+        </div>
+      </div>
+
+      <!-- QUANTITY -->
+      <div class="option-block">
+        <span>Quantity</span>
+        <div class="qty-box">
+          <button id="qty-minus">-</button>
+          <span id="qty-value">1</span>
+          <button id="qty-plus">+</button>
+        </div>
+      </div>
+
+      <!-- ACTIONS -->
+      <button class="add-cart" id="add-to-cart">Add to cart</button>
+      <button class="buy-now">Buy it now</button>
+
+    </div>
+    
+
+  </div>
+</section>
+<script src="main.js"></script>
+
+
+
+
+<!-- CART DRAWER -->
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-header">
+    <h3>SHOPPING CART <span id="cart-count">0</span></h3>
+    <button id="close-cart">✕</button>
+  </div>
+
+  <div class="cart-items" id="cart-items"></div>
+
+  <div class="cart-footer">
+    <div class="subtotal">
+      <span>SUBTOTAL:</span>
+      <strong id="cart-total">₹0</strong>
+    </div>
+    <button class="checkout-btn">CHECKOUT</button>
+  </div>
+</div>
+
+</body>
+
+</html>

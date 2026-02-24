@@ -13,18 +13,58 @@
   <body>
     <nav>
       <div class="nav__header">
+
+
+
+
+
+
         <div class="nav__logo">
-          <a href="#">SPIRE - FASHION</a>
+
+
+
+
+
+          <a href="index.html">
+            <img src="assets/IMG_2816.PNG" alt="Aurazy Logo" class="logo-img">
+          </a>
         </div>
+
+
+        <div class="nav__actions">
+
+
+
+
+  <!-- SEARCH -->
+  <i class="ri-search-line nav-icon" id="mobile-search"></i>
+
+  <!-- USER -->
+  <i class="ri-user-3-line nav-icon" id="mobile-account"></i>
+
+  <!-- CART -->
+  <div class="cart-icon mobile-cart" id="mobile-cart">
+    <i class="ri-shopping-bag-line nav-icon"></i>
+    <span id="mobile-cart-count">0</span>
+  </div>
+
+
+
         <div class="nav__menu__btn" id="menu-btn">
           <i class="ri-menu-line"></i>
         </div>
       </div>
+
+
+
+
       <ul class="nav__links" id="nav-links">
         <li><a href="#catalogue">CATALOGUE</a></li>
         <li><a href="#fashion">FASHION</a></li>
         <li><a href="#favourite">FAVOURITE</a></li>
         <li><a href="#lifestyle">LIFESTYLE</a></li>
+
+        <!--
         <li>
   <a href="https://wa.me/7999939085?text=Hey!%20I%20visited%20your%20fashion%20website%20and%20want%20to%20connect%20with%20you!" target="_blank">
     <button class="btn whatsapp-btn">
@@ -32,10 +72,49 @@
     </button>
   </a>
 </li>
+-->
+
+
+<li class="desktop-icons">
+  <button class="icon-btn" id="desktop-search">
+    <i class="ri-search-line"></i>
+  </button>
+
+  <button class="icon-btn" id="desktop-cart">
+    <i class="ri-user-3-line"></i>
+  </button>
+
+  <button class="icon-btn" id="cart-btn" onclick="openCart()">
+    <i class="ri-shopping-bag-line"></i>
+    <span class="cart-count" id="desktop-cart-count">0</span>
+  </button>
+</li>
+
+
+
+
+
+
+  
 
       </ul>
     </nav>
+
+
+        
+<div id="search-box" class="search-box">
+  <input type="text" placeholder="Search products..." />
+</div>
+
+
+
+
+
     <header>
+
+      
+
+
       <div class="section__container header__container">
         <div class="header__content">
           <h1>
@@ -60,7 +139,7 @@
 
         </div>
         <div class="header__image">
-          <img src="assets/1000132643-Picsart-BackgroundRemover.png" alt="header" />
+          <img src="assets/IMG_2683.PNG" alt="header" />
         </div>
       </div>
     </header>
@@ -83,36 +162,42 @@
       <div class="arrival__grid">
         <div class="arrival__card">
           <div class="arrival__image">
-            <img src="assets/IMG_8414.JPEG.jpg" alt="arrival" />
+            <a href="collection.html">
+            <img src="assets/IMG_2689.PNG" alt="arrival" />
+            </a>
           </div>
           <div class="arrival__content">
             <div>
               <h4>Hoodies & Sweatshirts</h4>
-              <a href="#">Explore Now</a>
+              <a href="collection.html">Explore Now</a>
             </div>
             <span><i class="ri-arrow-right-line"></i></span>
           </div>
         </div>
         <div class="arrival__card">
           <div class="arrival__image">
-            <img src="assets/IMG_8357.JPEG.jpg" alt="arrival" />
+            <a href="collection1.html">
+            <img src="assets/IMG_2690.PNG" alt="arrival" />
+            </a>
           </div>
           <div class="arrival__content">
             <div>
               <h4>Coats & Parkas</h4>
-              <a href="#">Explore Now</a>
+              <a href="collection1.html">Explore Now</a>
             </div>
             <span><i class="ri-arrow-right-line"></i></span>
           </div>
         </div>
         <div class="arrival__card">
           <div class="arrival__image">
-            <img src="assets/IMG_8348.JPEG.jpg" alt="arrival" />
+            <a href="collection2.html">
+            <img src="assets/IMG_2692.PNG" alt="arrival" />
+            </a>
           </div>
           <div class="arrival__content">
             <div>
               <h4>Tees & T-Shirt</h4>
-              <a href="#">Explore Now</a>
+              <a href="collection2.html">Explore Now</a>
             </div>
             <span><i class="ri-arrow-right-line"></i></span>
           </div>
@@ -123,7 +208,7 @@
     <section class="sale" id="fashion">
       <div class="section__container sale__container">
         <div class="sale__image">
-          <img src="assets/1000132660-Picsart-BackgroundRemover.jpg.png" alt="sale" />
+          <img src="assets/IMG_2683.PNG" alt="sale" />
         </div>
         <div class="sale__content">
           <h2><span>Big Offer Coming Soon!</span><br/></h2>
@@ -145,7 +230,7 @@
       <div class="favourite__grid">
         <div class="favourite__card">
           <div class="favourite__image">
-            <img src="assets/1759658415272.jpg" alt="favourite" />
+            <img src="assets/IMG_2689.PNG" alt="favourite" />
           </div>
           <div class="favourite__content">
             <div>
@@ -157,7 +242,7 @@
         </div>
         <div class="favourite__card">
           <div class="favourite__image">
-            <img src="assets/1759658458218.jpg" alt="favourite" />
+            <img src="assets/IMG_2690.PNG" alt="favourite" />
           </div>
           <div class="favourite__content">
             <div>
@@ -211,7 +296,8 @@
           <h4>Company</h4>
           <ul class="footer__links">
             <li><a href="#">About</a></li>
-            <li><a href="#">Contact Us</a></li>
+
+            <li><a href="contact.html">Contact Us</a></li>
             <li><a href="#">Support</a></li>
             <li><a href="#">Careers</a></li>
           </ul>
@@ -228,17 +314,61 @@
         <div class="footer__col">
           <h4>Legal</h4>
           <ul class="footer__links">
-            <li><a href="#">Terms & Conditions</a></li>
-            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="term.html">Terms & Conditions</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="refund-policy.html">Refund Policy</a></li>
+    <li><a href="shipping-policy.html">Shipping Policy</a></li>
           </ul>
         </div>
       </div>
       <div class="footer__bar">
-        Copyright © 2025 Web Design Mastery. All rights reserved.
+         © 2025 Aurazy. All rights reserved.
       </div>
     </footer>
 
     <script src="https://unpkg.com/scrollreveal"></script>
     <script src="main.js"></script>
+
+
+    
+
+
+
+
+
+
+
+
+
+    <!-- CART DRAWER -->
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-header">
+    <h3>SHOPPING CART <span id="cart-count">0</span></h3>
+    <button id="close-cart">✕</button>
+  </div>
+
+  <div class="cart-items" id="cart-items">
+    <!-- JS se items aayenge -->
+  </div>
+
+  <div class="cart-footer">
+    <div class="subtotal">
+      <span>SUBTOTAL:</span>
+      <strong id="cart-total">₹0</strong>
+    </div>
+
+    <button class="checkout-btn">CHECKOUT</button>
+  </div>
+</div>
+
+
+
+
+
+
   </body>
+
+
+
+
 </html>

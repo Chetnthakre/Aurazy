@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Collection</title>
+
+  <!-- SAME CSS FILE -->
+  <link rel="stylesheet" href="styles.css"/>
+
+  <!-- Remix Icon -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+
+<section class="section__container collection__container">
+
+  <!-- TOP BAR -->
+  <div class="collection__top">
+    <div class="filters">
+      <select id="availability-filter">
+        <option value="all">Availability</option>
+        <option value="in">In stock</option>
+        <option value="out">Out of stock</option>
+      </select>
+
+      <select id="price-filter">
+        <option value="default">Price</option>
+        <option value="low">Low to High</option>
+        <option value="high">High to Low</option>
+      </select>
+    </div>
+
+    <div class="sort">
+      <select id="sort-filter">
+        <option value="default">Sort by</option>
+        <option value="best">Best Selling</option>
+        <option value="new">Newest</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- PRODUCT GRID -->
+  <div class="product__grid">
+
+    <!-- PRODUCT CARD -->
+    <div class="product__card" data-stock="in" data-price="499" data-new="1" data-best="20">
+      <a href="product.html?id=1">
+      <img src="assets/IMG_2689.PNG" alt="">
+      </a>
+      <h4>Product Name</h4>
+      <p><span class="old">Rs. 1299</span> Rs. 499</p>
+      <button class="btn" onclick="location.href='product.html?id=1'">Choose Options</button>
+    </div>
+
+
+     <!-- PRODUCT CARD -->
+    <div class="product__card" data-stock="in" data-price="99900">
+       <a href="product.html?id=2">
+      <img src="assets/IMG_2690.PNG" alt="">
+      </a>
+      <h4>Product Name</h4>
+      <p><span class="old">Rs. 1809</span> Rs. 699</p>
+      <button class="btn" onclick="location.href='product.html?id=1'">Choose Options</button>
+    </div>
+
+
+     <!-- PRODUCT CARD -->
+    <div class="product__card" data-stock="in" data-price="9000">
+       <a href="product.html">
+      <img src="assets/IMG_2689.PNG" alt="">
+      </a>
+      <h4>Product Name</h4>
+      <p><span class="old">Rs. 1299</span> Rs. 499</p>
+      <button class="btn" onclick="location.href='product.html'">Choose Options</button>
+    </div>
+
+     <!-- PRODUCT CARD -->
+    <div class="product__card" data-stock="in">
+       <a href="product.html">
+      <img src="assets/IMG_2689.PNG" alt="">
+      </a>
+      <h4>Product Name</h4>
+      <p><span class="old">Rs. 1299</span> Rs. 499</p>
+      <button class="btn" onclick="location.href='product.html'">Choose Options</button>
+    </div>
+
+     <!-- PRODUCT CARD -->
+    <div class="product__card" data-stock="in">
+       <a href="product.html">
+      <img src="assets/IMG_2689.PNG" alt="">
+      </a>
+      <h4>Product Name</h4>
+      <p><span class="old">Rs. 1299</span> Rs. 499</p>
+      <button class="btn" onclick="location.href='product.html'">Choose Options</button>
+    </div>
+
+
+     <!-- PRODUCT CARD -->
+    <div class="product__card" data-stock="in">
+       <a href="product.html">
+      <img src="assets/IMG_2689.PNG" alt="">
+      </a>
+      <h4>Product Name</h4>
+      <p><span class="old">Rs. 1299</span> Rs. 499</p>
+      <button class="btn" onclick="location.href='product.html'">Choose Options</button>
+    </div>
+
+
+     <!-- PRODUCT CARD -->
+    <div class="product__card" data-stock="in">
+       <a href="product.html">
+      <img src="assets/IMG_2689.PNG" alt="">
+      </a>
+      <h4>Product Name</h4>
+      <p><span class="old">Rs. 1299</span> Rs. 499</p>
+      <button class="btn" onclick="location.href='product.html'">Choose Options</button>
+    </div>
+
+
+     <!-- PRODUCT CARD -->
+    <div class="product__card" data-stock="in">
+       <a href="product.html">
+      <img src="assets/IMG_2689.PNG" alt="">
+      </a>
+      <h4>Product Name</h4>
+      <p><span class="old">Rs. 1299</span> Rs. 499</p>
+      <button class="btn" onclick="location.href='product.html'">Choose Options</button>
+    </div>
+
+     <!-- PRODUCT CARD -->
+    <div class="product__card" data-stock="out">
+       <a href="product.html">
+      <img src="assets/IMG_2689.PNG" alt="">
+      </a>
+      <h4>Product Name</h4>
+      <p><span class="old">Rs. 1299</span> Rs. 499</p>
+      <button class="btn" onclick="location.href='product.html'">Choose Options</button>
+    </div>
+
+
+
+    <!-- COPY THIS CARD 9 TIMES (10 TOTAL) -->
+    <div class="product__card" data-stock="out">
+       <a href="product.html">
+      <img src="assets/IMG_2689.PNG" alt="">
+      </a>
+      <h4>Product Name</h4>
+      <p><span class="old">Rs. 999</span> Rs. 499</p>
+      <button class="btn" onclick="location.href='product.html'">Choose Options</button>
+    </div>
+
+    <!-- aur cards add karte jao -->
+
+  </div>
+
+</section>
+
+<script src="main.js"></script>
+
+</body>
+</html>
